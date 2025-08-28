@@ -1,40 +1,10 @@
-python-exercises
-sql-exercises# Simple loop and condition practice
+# SQL and Python Practice
 
-names = ["Alice", "Bob", "Charlie", "Diana"]
+This repository is a collection of practice exercises I’ve completed while teaching myself the basics of SQL and Python.  
+I come from a background in data entry and customer support, and I’m transitioning into software development by learning coding fundamentals step by step.  
 
-for name in names:
-    if name.startswith("C"):
-        print(f"{name} starts with C")
-    else:
-        print(f"{name} does not start with C")# A very simple calculator function
+### Contents
+- Python basics: loops, conditions, lists, simple automation
+- SQL queries: SELECT, JOIN, GROUP BY, filtering
 
-def calculator(a, b, operation):
-    if operation == "add":
-        return a + b
-    elif operation == "subtract":
-        return a - b
-    elif operation == "multiply":
-        return a * b
-    elif operation == "divide":
-        return a / b if b != 0 else "Error: Division by zero"
-    else:
-        return "Unknown operation"
-
-print(calculator(10, 5, "add"))
-print(calculator(10, 5, "divide"))-- Select all students
-SELECT * FROM students;
-
--- Get all students with grade A
-SELECT name, grade
-FROM students
-WHERE grade = 'A';
-
--- Count how many students per grade
-SELECT grade, COUNT(*) as total
-FROM students
-GROUP BY grade;-- Join students and courses
-SELECT s.name, c.course_name
-FROM students s
-JOIN enrollments e ON s.id = e.student_id
-JOIN courses c ON e.course_id = c.id;
+This repo is meant to track my learning journey and demonstrate my problem-solving skills as I grow.
